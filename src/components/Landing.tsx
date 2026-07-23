@@ -6,7 +6,7 @@ import astronaut from "@/assets/astronaut-hero.png";
 
 const GMAIL_COMPOSE_URL =
   "https://mail.google.com/mail/?view=cm&fs=1&to=anushkamkulkarni@gmail.com";
-const RESUME_URL = "/resume/Anushka_Kulkarni_VIT_Resume.pdf";
+const RESUME_URL = "/resume/Anushka_Kulkarni_VIT_Resume_2026.pdf";
 export default function Landing() {
   return (
     <main className="relative min-h-screen overflow-hidden bg-space text-foreground">
