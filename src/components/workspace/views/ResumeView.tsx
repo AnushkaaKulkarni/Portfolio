@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Download, ExternalLink, FileText } from "lucide-react";
 
-const RESUME_URL = "/resume/Anushka_Kulkarni_VIT_Resume_2026.pdf";
+const RESUME_URL = "/resume/Anushka_resume.pdf";
 
 export function ResumeView() {
   return (
