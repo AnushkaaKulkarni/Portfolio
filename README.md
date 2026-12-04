@@ -37,7 +37,9 @@ This project is configured for Vercel deployment.
 3. Vercel will automatically detect the configuration from `vercel.json`
 4. Deploy
 
-The build command is set to `bun run build` and the output directory is `.output/public`.
+The Vite configuration uses Nitro's Vercel preset, which creates the `.vercel/output`
+Build Output API bundle for the server-rendered app. Vercel runs `npm run build`; avoid
+setting a static output directory or an SPA rewrite, since those would bypass the server.
 
 ## Project Structure
 
